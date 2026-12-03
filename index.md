@@ -242,6 +242,7 @@ The five artefacts follow the order of the work. The charter sets the rules. The
 **Action:** I wrote the agreements on one page and tied the labelling and documentation check to the definition of done. In August I spent two full weeks preparing sites for acceptance, and the definition of done explains why that time was needed.
 
 **Result:** I could see which agreements protect the handover date. A site is finished when the customer can verify it, not when the equipment works. The weak point is that I wrote the charter from my side. I am the only learner, and the team members are colleagues, not students. Next time I will read it out at a stand-up and change whatever does not match how the team works.
+
 ---
 
 ## 2. User stories and tasks
