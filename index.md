@@ -232,14 +232,16 @@ The five artefacts follow the order of the work. The charter sets the rules. The
 - Out of scope: Customer network design decisions outside the agreed scope.
 - Escalation: Problems that block a sprint goal go to the mentor on the day they are found.
 
+
 ### Reflection
 
-Writing the charter made me state rules I already followed without thinking. The daily stand-up, the 08h00 to 17h00 day and the mentor signature on my monthly report all existed at work, but they lived in habit. Putting them on one page showed me which agreements protect the handover date.
+**Situation:** The team's agreements existed only as habit. The daily stand-up, the 08h00 to 17h00 day and the mentor's signature on my monthly report were never written down.
 
-The labelling and documentation check is one of them. In August I spent two full weeks preparing sites for acceptance. The definition of done explains why that time was needed: a site is finished when the customer can verify it, not when the equipment works.
+**Task:** I had to put them in one charter for the OTN site delivery project, together with the roles and a definition of done.
 
-The weak point is that I wrote the charter from my side. I am the only learner, and the team members are colleagues, not students. Next time I would read it out at a stand-up and change whatever does not match how the team works.
+**Action:** I wrote the agreements on one page and tied the labelling and documentation check to the definition of done. In August I spent two full weeks preparing sites for acceptance, and the definition of done explains why that time was needed.
 
+**Result:** I could see which agreements protect the handover date. A site is finished when the customer can verify it, not when the equipment works. The weak point is that I wrote the charter from my side. I am the only learner, and the team members are colleagues, not students. Next time I will read it out at a stand-up and change whatever does not match how the team works.
 ---
 
 ## 2. User stories and tasks
@@ -283,11 +285,13 @@ As the WIL mentor, I want a monthly report and attendance register, so that prog
 
 ### Reflection
 
-Writing stories from the user's side changed how I read my own tasks. "Site detail design for 28 sites" sounds like a document count. As a story, it is something an installer needs so that nobody opens a chassis and has to guess which board goes where. The acceptance criteria forced me to say what done looks like before I started.
+**Situation:** Tasks such as "site detail design for 28 sites" read like a document count, and I had no written definition of done for them.
 
-Splitting stories into tasks also made the volume visible. Eighty-seven designs in three weeks is workable because the steps repeat for every site.
+**Task:** I had to turn the work into user stories with acceptance criteria and tasks.
 
-My first draft of US-02 was too large. It covered planning, installation and configuration in one story. In a sprint plan that would not fit one week, so I would split it into a planning story and an installation story.
+**Action:** I wrote each story from the user's side. An installer needs the design so that nobody opens a chassis and has to guess which board goes where. I set the acceptance criteria before I started and split each story into tasks. My first draft of US-02 covered planning, installation and configuration in one story.
+
+**Result:** Splitting the stories into tasks made the volume visible. Eighty-seven designs in three weeks is workable because the steps repeat for every site. US-02 was too large to fit one sprint week. I would split it into a planning story and an installation story.
 
 ---
 
@@ -314,11 +318,13 @@ The backlog is ordered by priority. Points are my relative estimates (1 is a sma
 
 ### Reflection
 
-The order of the backlog follows dependencies, not effort. Design comes first because installation, preparation and handover all depend on it. Preparation sits before handover because a site that fails the customer's check costs another visit.
+**Situation:** The product backlog held 12 items from July and August. Design batches of 28, 37 and 22 sites were the same story with different loads.
 
-Estimating was harder for design work than for the other items. PB-04, PB-05 and PB-06 are the same story with 28, 37 and 22 sites, and the load is different each time. I scored the 37-site batch higher for that reason. A better method is to size one site and multiply, then compare that with what the team can finish in a week.
+**Task:** I had to order the items by priority and estimate each one in points.
 
-The backlog also showed me that the July and August work follows one cycle: design, prepare, hand over. PB-12 starts that cycle again with the next batch of sites.
+**Action:** I ordered the backlog by dependency, not effort. Design comes first because installation, preparation and handover depend on it. Preparation sits before handover because a site that fails the customer's check costs another visit. I scored the 37-site batch higher than the other two because its load was larger.
+
+**Result:** The order held across both months, but estimating design work was harder than estimating the other items. A better method is to size one site, multiply, and compare the total with what the team can finish in a week. The backlog also showed that the work follows one cycle: design, prepare, hand over. PB-12 starts that cycle again with the next batch of sites.
 
 ---
 
@@ -357,11 +363,13 @@ The backlog also showed me that the July and August work follows one cycle: desi
 
 ### Reflection
 
-A sprint goal of "14 sites handed over" only works if the earlier sprints are finished. By Sprint 9, almost no new work was left. The tasks were checks and the customer demonstration, and that is the reason the goal was realistic for one week.
+**Situation:** Sprint 9 (24 to 28 August) had one goal: hand over 14 sites, with the customer shown the installation quality and the equipment functionality.
 
-The sprint backlog also gave me a daily picture that the product backlog does not. At each stand-up I could see which task was open and whether it threatened Friday's handover. Tasks T-03 and T-04 were the ones with the most risk, because a failed service test cannot be fixed on the day of the demonstration.
+**Task:** I had to plan the week so the handover could happen on Friday.
 
-If I plan another handover sprint, I will add a buffer day before the customer visit. Sprint 9 had none, and any failed check would have pushed the handover into the next sprint.
+**Action:** I split the sprint into eight tasks. They covered confirming the site list, checking labels and documentation, testing services, preparing the demonstration, handing over, and recording the outcome. At each stand-up I checked which task was open and whether it threatened Friday. T-03 and T-04 carried the most risk, because a failed service test cannot be fixed on the day of the demonstration.
+
+**Result:** The 14 sites were handed over. The goal was realistic for one week because the earlier sprints were finished and only checks and the demonstration were left. Sprint 9 had no buffer day, so any failed check would have pushed the handover into the next sprint. If I plan another handover sprint, I will add a buffer day before the customer visit.
 
 ---
 
@@ -402,9 +410,11 @@ If I plan another handover sprint, I will add a buffer day before the customer v
 
 ### Reflection
 
-The logbook is where I saw the pattern across the nine weeks. July and August follow one cycle: design the sites, prepare them, hand them over. The retrospective notes repeat one theme. Work done earlier in the cycle decides how calm the handover week is.
+**Situation:** Before this assessment I treated the weekly report as the record of my work. Over nine weeks, July and August followed one cycle: design the sites, prepare them, hand them over.
 
-Before this assessment I treated the weekly report as the record of my work. The logbook is more useful because it records what I would change, not only what I did. The "change" column gave me an action for each sprint, and several of them, such as batching design reviews and adding a buffer day, apply to the next batch of sites.
+**Task:** I had to keep an Agile logbook with a stand-up format and a retrospective for each sprint.
 
-The main gap is detail. My reports describe each week in a paragraph. A logbook kept every day would show the small blockers that a weekly summary hides, so I will write the stand-up entry at the end of each day from now on.
+**Action:** I used the format Yesterday, Today, Blockers. For each sprint I wrote what went well and what I would change.
+
+**Result:** The retrospectives repeated one theme: work done earlier in the cycle decides how calm the handover week is. The "change" column gave me an action for each sprint. Batching design reviews and adding a buffer day apply to the next batch of sites. The gap is detail. My reports describe each week in a paragraph, and that hides the small blockers. From now on I will write the stand-up entry at the end of each day.
 
